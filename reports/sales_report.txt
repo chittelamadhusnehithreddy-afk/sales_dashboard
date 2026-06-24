@@ -1,0 +1,45 @@
+==================================================
+SALES ANALYSIS REPORT
+Generated: 2026-06-24 09:43:49
+==================================================
+
+OVERALL NUMBERS
+------------------------------
+Total Revenue : $219850.0
+Total Profit  : $99355.0
+Profit Margin : 45.2%
+Total Orders  : 83
+
+TOP 5 PRODUCTS
+------------------------------
+1. Laptop Pro - $72000
+2. Monitor 4K - $32400
+3. Headphones - $18600
+4. Keyboard Mech - $16340
+5. Standing Desk - $16200
+
+REVENUE BY REGION
+------------------------------
+North : $65415 (29.8%)
+East : $58170 (26.5%)
+West : $57260 (26.0%)
+South : $39005 (17.7%)
+
+SALES REP LEADERBOARD
+------------------------------
+1. Alice Johnson - $65415
+2. Carol White - $58170
+3. David Brown - $57260
+4. Bob Smith - $39005
+
+CHARTS SAVED
+------------------------------
+top_products.png
+region_distribution.png
+monthly_trend.png
+category_breakdown.png
+sales_rep_performance.png
+
+==================================================
+end of report
+==================================================
